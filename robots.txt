@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Add absolute Sitemap URL using scripts/finalise-seo.mjs after confirming the production domain.

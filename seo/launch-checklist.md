@@ -1,0 +1,12 @@
+# Chore & Order launch checklist
+
+- Confirm production origin (current Cloudflare Worker is staging). Run `node scripts/finalise-seo.mjs https://YOUR-VERIFIED-DOMAIN` to write absolute canonicals, OG URLs, JSON-LD IDs, sitemap and robots sitemap reference. Commit output. Do not submit staging to Search Console.
+- Verify each route returns HTTP 200 and missing routes return HTTP 404 (not a soft 404); check canonical host redirects and trailing slash policy. Verify sitemap in Search Console.
+- Confirm legal/trading name, business contact details, insurance, terms, coverage, hours, prices and GBP before publishing those claims. Do not expose a private home address for a service-area business. Add verified GBP URL, appropriate public NAP, hours and company details to relevant pages/schema; no invented geo or ratings.
+- GBP: proposed primary House cleaning service; confirm available UK secondary categories and add actual services. Link the canonical homepage using UTM tags; use service URLs where Google supports links. Match hours and coverage. Answer genuine customer questions without fabricated reviews or Q&A.
+- FAQ answers are visible HTML. Do not expect FAQ rich results for a cleaning business. LocalBusiness schema omits unknown required address for Google rich-result eligibility; validate once details are available.
+- Connect the enquiry form to a genuine delivery endpoint, add verified data-controller privacy notice, test validation, spam protection and actual delivery. At present the form only prepares a local summary; no booking or submission occurs.
+- Replace iStock preview with a licensed version before commercial launch. Replace external photos with rights-cleared genuine photos where possible. Suggested filenames: domestic-cleaning-shrewsbury-kitchen.webp, office-cleaning-shrewsbury-floor.webp, holiday-let-cleaning-shrewsbury-bedding.webp. Never assert that stock photographs depict actual staff, customers or Shrewsbury properties.
+- Verify mobile layout, links, images, metadata, Core Web Vitals, accessibility and contact form in the live browser.
+- Do not publish standalone village/town pages until coverage, actual logistics and distinctive content are confirmed. Shrewsbury is the homepage target; nearby areas are consolidated in /areas/.
+- Keyword volumes were unavailable on the connected Ahrefs plan; validate with first-party Search Console after launch.
